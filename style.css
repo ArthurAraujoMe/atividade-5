@@ -1,0 +1,16 @@
+body {
+    background-color: #1a3f1d;
+    color: rgb(255, 255, 255);
+}
+
+.caixa {
+    background-color: white;
+    width: 25px;
+    height: 25px;
+}
+
+.caixaAtivo {
+    background-color: green;
+    width: 25px;
+    height: 25px;
+}
