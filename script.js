@@ -45,3 +45,14 @@ botao2.addEventListener("click", function() {
 });
 
 //Atividade 6
+
+const CaixaTexto = document.querySelector("#CaixaTexto");
+
+const botao3 = document.querySelector("#botao3");
+
+const texto = document.querySelector(".texto");
+
+botao3.addEventListener("click", function(event){
+    texto.textContent = CaixaTexto.value;
+    event.preventDefault();
+});
